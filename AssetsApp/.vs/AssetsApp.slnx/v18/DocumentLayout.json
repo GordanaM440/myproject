@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\AssetsApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA17D590-030A-7160-0DCC-1ED42FDB6BB7}|AssetsApp\\AssetsApp.csproj|c:\\lexicon\\week 3 - gordana milevska\\assetsapp\\assetsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA17D590-030A-7160-0DCC-1ED42FDB6BB7}|AssetsApp\\AssetsApp.csproj|solutionrelative:assetsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA17D590-030A-7160-0DCC-1ED42FDB6BB7}|AssetsApp\\AssetsApp.csproj|c:\\lexicon\\week 3 - gordana milevska\\assetsapp\\assetsapp\\computer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA17D590-030A-7160-0DCC-1ED42FDB6BB7}|AssetsApp\\AssetsApp.csproj|solutionrelative:assetsapp\\computer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA17D590-030A-7160-0DCC-1ED42FDB6BB7}|AssetsApp\\AssetsApp.csproj|c:\\lexicon\\week 3 - gordana milevska\\assetsapp\\assetsapp\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA17D590-030A-7160-0DCC-1ED42FDB6BB7}|AssetsApp\\AssetsApp.csproj|solutionrelative:assetsapp\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA17D590-030A-7160-0DCC-1ED42FDB6BB7}|AssetsApp\\AssetsApp.csproj|c:\\lexicon\\week 3 - gordana milevska\\assetsapp\\assetsapp\\phone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA17D590-030A-7160-0DCC-1ED42FDB6BB7}|AssetsApp\\AssetsApp.csproj|solutionrelative:assetsapp\\phone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Device.cs",
+              "DocumentMoniker": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\AssetsApp\\AssetsApp\\Device.cs",
+              "RelativeDocumentMoniker": "AssetsApp\\Device.cs",
+              "ToolTip": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\AssetsApp\\AssetsApp\\Device.cs",
+              "RelativeToolTip": "AssetsApp\\Device.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwBUAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:03:46.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Computer.cs",
+              "DocumentMoniker": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\AssetsApp\\AssetsApp\\Computer.cs",
+              "RelativeDocumentMoniker": "AssetsApp\\Computer.cs",
+              "ToolTip": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\AssetsApp\\AssetsApp\\Computer.cs",
+              "RelativeToolTip": "AssetsApp\\Computer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwBYAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:02:25.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Phone.cs",
+              "DocumentMoniker": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\AssetsApp\\AssetsApp\\Phone.cs",
+              "RelativeDocumentMoniker": "AssetsApp\\Phone.cs",
+              "ToolTip": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\AssetsApp\\AssetsApp\\Phone.cs",
+              "RelativeToolTip": "AssetsApp\\Phone.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:01:30.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\AssetsApp\\AssetsApp\\Program.cs",
+              "RelativeDocumentMoniker": "AssetsApp\\Program.cs",
+              "ToolTip": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\AssetsApp\\AssetsApp\\Program.cs",
+              "RelativeToolTip": "AssetsApp\\Program.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAswLsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:59:24.225Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

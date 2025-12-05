@@ -1,0 +1,14 @@
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\obj\Debug\net10.0\AssetsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\obj\Debug\net10.0\AssetsApp.AssemblyInfoInputs.cache
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\obj\Debug\net10.0\AssetsApp.AssemblyInfo.cs
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\obj\Debug\net10.0\AssetsApp.csproj.CoreCompileInputs.cache
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\bin\Debug\net10.0\AssetsApp.exe
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\bin\Debug\net10.0\AssetsApp.deps.json
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\bin\Debug\net10.0\AssetsApp.runtimeconfig.json
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\bin\Debug\net10.0\AssetsApp.dll
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\bin\Debug\net10.0\AssetsApp.pdb
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\obj\Debug\net10.0\AssetsApp.dll
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\obj\Debug\net10.0\refint\AssetsApp.dll
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\obj\Debug\net10.0\AssetsApp.pdb
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\obj\Debug\net10.0\AssetsApp.genruntimeconfig.cache
+C:\Lexicon\Week 3 - Gordana MIlevska\AssetsApp\AssetsApp\obj\Debug\net10.0\ref\AssetsApp.dll

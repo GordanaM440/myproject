@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\Models\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{966D51DE-F2A1-43E7-8EC5-85DAB0DD9933}|Models\\Models.csproj|c:\\lexicon\\week 3 - gordana milevska\\models\\models\\deviceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966D51DE-F2A1-43E7-8EC5-85DAB0DD9933}|Models\\Models.csproj|solutionrelative:models\\deviceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966D51DE-F2A1-43E7-8EC5-85DAB0DD9933}|Models\\Models.csproj|c:\\lexicon\\week 3 - gordana milevska\\models\\models\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966D51DE-F2A1-43E7-8EC5-85DAB0DD9933}|Models\\Models.csproj|solutionrelative:models\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966D51DE-F2A1-43E7-8EC5-85DAB0DD9933}|Models\\Models.csproj|c:\\lexicon\\week 3 - gordana milevska\\models\\models\\currencyconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966D51DE-F2A1-43E7-8EC5-85DAB0DD9933}|Models\\Models.csproj|solutionrelative:models\\currencyconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966D51DE-F2A1-43E7-8EC5-85DAB0DD9933}|Models\\Models.csproj|c:\\lexicon\\week 3 - gordana milevska\\models\\models\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966D51DE-F2A1-43E7-8EC5-85DAB0DD9933}|Models\\Models.csproj|solutionrelative:models\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeviceService.cs",
+              "DocumentMoniker": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\Models\\Models\\DeviceService.cs",
+              "RelativeDocumentMoniker": "Models\\DeviceService.cs",
+              "ToolTip": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\Models\\Models\\DeviceService.cs",
+              "RelativeToolTip": "Models\\DeviceService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAowEcAAACDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T11:04:08.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CurrencyConverter.cs",
+              "DocumentMoniker": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\Models\\Models\\CurrencyConverter.cs",
+              "RelativeDocumentMoniker": "Models\\CurrencyConverter.cs",
+              "ToolTip": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\Models\\Models\\CurrencyConverter.cs",
+              "RelativeToolTip": "Models\\CurrencyConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T11:03:10.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Device.cs",
+              "DocumentMoniker": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\Models\\Models\\Device.cs",
+              "RelativeDocumentMoniker": "Models\\Device.cs",
+              "ToolTip": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\Models\\Models\\Device.cs",
+              "RelativeToolTip": "Models\\Device.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T10:59:52.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\Models\\Models\\Program.cs",
+              "RelativeDocumentMoniker": "Models\\Program.cs",
+              "ToolTip": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\Models\\Models\\Program.cs",
+              "RelativeToolTip": "Models\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T10:58:23.936Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
