@@ -156,4 +156,3 @@ UML-diagram
                    │ + Currency: string               │
                    │ + LocalPrice: decimal            │
                    └──────────────────────────────────┘
-
