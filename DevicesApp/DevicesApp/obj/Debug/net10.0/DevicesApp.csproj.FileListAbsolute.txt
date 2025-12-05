@@ -1,0 +1,14 @@
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\bin\Debug\net10.0\DevicesApp.exe
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\bin\Debug\net10.0\DevicesApp.deps.json
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\bin\Debug\net10.0\DevicesApp.runtimeconfig.json
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\bin\Debug\net10.0\DevicesApp.dll
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\bin\Debug\net10.0\DevicesApp.pdb
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\obj\Debug\net10.0\DevicesApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\obj\Debug\net10.0\DevicesApp.AssemblyInfoInputs.cache
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\obj\Debug\net10.0\DevicesApp.AssemblyInfo.cs
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\obj\Debug\net10.0\DevicesApp.csproj.CoreCompileInputs.cache
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\obj\Debug\net10.0\DevicesApp.dll
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\obj\Debug\net10.0\refint\DevicesApp.dll
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\obj\Debug\net10.0\DevicesApp.pdb
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\obj\Debug\net10.0\DevicesApp.genruntimeconfig.cache
+C:\Lexicon\Week 3 - Gordana MIlevska\DevicesApp\DevicesApp\obj\Debug\net10.0\ref\DevicesApp.dll

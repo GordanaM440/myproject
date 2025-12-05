@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\DevicesApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7FF1D1-94E2-BE21-FA29-BABA1711FA0D}|DevicesApp\\DevicesApp.csproj|c:\\lexicon\\week 3 - gordana milevska\\devicesapp\\devicesapp\\mobilephone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7FF1D1-94E2-BE21-FA29-BABA1711FA0D}|DevicesApp\\DevicesApp.csproj|solutionrelative:devicesapp\\mobilephone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7FF1D1-94E2-BE21-FA29-BABA1711FA0D}|DevicesApp\\DevicesApp.csproj|c:\\lexicon\\week 3 - gordana milevska\\devicesapp\\devicesapp\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7FF1D1-94E2-BE21-FA29-BABA1711FA0D}|DevicesApp\\DevicesApp.csproj|solutionrelative:devicesapp\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7FF1D1-94E2-BE21-FA29-BABA1711FA0D}|DevicesApp\\DevicesApp.csproj|c:\\lexicon\\week 3 - gordana milevska\\devicesapp\\devicesapp\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7FF1D1-94E2-BE21-FA29-BABA1711FA0D}|DevicesApp\\DevicesApp.csproj|solutionrelative:devicesapp\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D7FF1D1-94E2-BE21-FA29-BABA1711FA0D}|DevicesApp\\DevicesApp.csproj|c:\\lexicon\\week 3 - gordana milevska\\devicesapp\\devicesapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D7FF1D1-94E2-BE21-FA29-BABA1711FA0D}|DevicesApp\\DevicesApp.csproj|solutionrelative:devicesapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MobilePhone.cs",
+              "DocumentMoniker": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\DevicesApp\\DevicesApp\\MobilePhone.cs",
+              "RelativeDocumentMoniker": "DevicesApp\\MobilePhone.cs",
+              "ToolTip": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\DevicesApp\\DevicesApp\\MobilePhone.cs",
+              "RelativeToolTip": "DevicesApp\\MobilePhone.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:39:08.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Laptop.cs",
+              "DocumentMoniker": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\DevicesApp\\DevicesApp\\Laptop.cs",
+              "RelativeDocumentMoniker": "DevicesApp\\Laptop.cs",
+              "ToolTip": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\DevicesApp\\DevicesApp\\Laptop.cs",
+              "RelativeToolTip": "DevicesApp\\Laptop.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:38:14.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Device.cs",
+              "DocumentMoniker": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\DevicesApp\\DevicesApp\\Device.cs",
+              "RelativeDocumentMoniker": "DevicesApp\\Device.cs",
+              "ToolTip": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\DevicesApp\\DevicesApp\\Device.cs",
+              "RelativeToolTip": "DevicesApp\\Device.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:37:31.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\DevicesApp\\DevicesApp\\Program.cs",
+              "RelativeDocumentMoniker": "DevicesApp\\Program.cs",
+              "ToolTip": "C:\\Lexicon\\Week 3 - Gordana MIlevska\\DevicesApp\\DevicesApp\\Program.cs",
+              "RelativeToolTip": "DevicesApp\\Program.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAgwAwAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T12:33:57.345Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
